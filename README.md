@@ -53,8 +53,7 @@ To simulate the design, follow these steps:
 
 To get a local copy of the project, you can clone the repository using the below mentioned command:
 
-      git clone https://github.com/riaagarwal21/2-bit-Vedic-Multiplier
-
+      git clone https://github.com/lovishthapar/2-bit-Vedic-Multiplier 
 ## Simulation Results
 
 ![image](https://github.com/user-attachments/assets/1548101f-9a3f-405e-baa7-d9d48574af1d)
